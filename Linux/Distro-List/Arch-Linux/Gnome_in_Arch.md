@@ -8,7 +8,7 @@
 
 - `sudo pacman -Syu`
 - `sudo pacman -S gnome gdm spice-vdagent`
-- `sudo systemctl enable gdm`
+- `sudo systemctl enable --now gdm`
 - `reboot`
 - Log into the system Using GUI
 - Open `Settings`
