@@ -36,7 +36,7 @@ Find the `[default_session]` section and modify the `command` line to point to `
 
 ```toml
 [default_session]
-command = "tuigreet --sessions /usr/share/wayland-sessions:/usr/share/xsessions" # Edit this line
+command = "tuigreet --background matrix --remember-session --sessions /usr/share/wayland-sessions:/usr/share/xsessions" # Edit this line
 user = "greeter" # Leave this line as it is
 ```
 
@@ -60,8 +60,38 @@ After reboot, you should see the TUI login interface in the terminal.
 
 ---
 
-## **Gnome Related stuffs**
-- Log into the system Using GUI
-- Open `Settings`
-- Go to `Power`
-- Turn off `Automatic Screen Blank`
+## PAM related shit **(important)**
+
+### Before:
+
+The the edit, it (`/etc/pam.d/greetd`) might look like this
+
+```
+#%PAM-1.0
+
+auth       required     pam_securetty.so
+auth       requisite    pam_nologin.so
+auth       include      system-local-login
+account    include      system-local-login
+session    include      system-local-login
+```
+
+### After:
+
+Save it like this:
+
+```
+#%PAM-1.0
+
+auth       required     pam_securetty.so
+auth       requisite    pam_nologin.so
+auth       include      system-local-login
+auth       optional     pam_gnome_keyring.so
+
+account    include      system-local-login
+
+session    include      system-local-login
+session    optional     pam_gnome_keyring.so auto_start
+```
+
+Now you have got free from the unwanted/random authentication prompt.
