@@ -11,3 +11,4 @@
 - [September 2026](./Attendance-September-2026.md)
 - [October 2026](./Attendance-October-2026.md)
 - [November 2026](./Attendance-November-2026.md)
+- [December 2026](./Attendance-December-2026.md)
