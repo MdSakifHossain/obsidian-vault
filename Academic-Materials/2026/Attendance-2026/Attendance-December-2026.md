@@ -14,47 +14,39 @@
 
 ### Week 1
 
-| Name        |  Class  | 1<br>`(Tue)` | 2<br>`(Wed)` | 3<br>`(Thu)` | 4<br>`(Fri)` | 5<br>`(Sat)` | 6<br>`(Sun)` | 7<br>`(Mon)` | Total<br>`(n)` |
+| Name        |  Class  | 1<br>`(Tue)` | 2<br>`(Wed)` | 3<br>`(Thu)` | 4<br>`(Fri)` | 5<br>`(Sat)` | 6<br>`(Sun)` | 7<br>`(Mon)` | Total<br>`(6)` |
 | :---------- | :-----: | :----------: | :----------: | :----------: | :----------: | :----------: | :----------: | :----------: | :------------: |
-| Habiba      |    0    |      p       |      p       |      p       |      x       |      -       |      p       |      p       |                |
-| Humayra     |    0    |      n       |      n       |      n       |      n       |      p       |      p       |      p       |                |
-| Osman       |    0    |      p       |      p       |      -       |      x       |      -       |      -       |      -       |                |
-| Shahin      |    3    |      p       |      p       |      p       |      x       |      p       |      -       |      -       |                |
-| Tuhin       |    3    |      p       |      p       |      p       |      x       |      p       |      -       |      -       |                |
-| Mujahid     |    2    |      p       |      -       |      p       |      x       |      p       |      p       |      -       |                |
-| Nusrat      |    4    |      p       |      p       |      p       |      p       |      p       |      p       |      p       |                |
-| Yasmin      |    3    |      p       |      p       |      -       |      x       |      p       |      p       |      -       |                |
-| Omor        |    1    |      -       |      -       |      -       |      x       |      p       |      -       |      -       |                |
-| An_Nafi     |    0    |      p       |      p       |      -       |      x       |      p       |      p       |      p       |                |
-| Liza        |    7    |      p       |      p       |      p       |      p       |      p       |      -       |      -       |                |
-| Shihab      |    7    |      -       |      -       |      -       |      x       |      -       |      -       |      -       |                |
-| Drishty     |    7    |      p       |      p       |      -       |      x       |      -       |      -       |      -       |                |
-| Nishan      |    5    |      2p      |      2p      |      2p      |      x       |      2p      |      2p      |      2p      |                |
-| Shonamoni   |    4    |      2p      |      2p      |      2p      |      x       |      2p      |      2p      |      2p      |                |
-| Alif        |    2    |      p       |      p       |      p       |      x       |      p       |      p       |      p       |                |
-| Mahmudullah | Nurcery |      p       |      p       |      -       |      p       |      p       |      p       |      p       |                |
+| Habiba      |    0    |      p       |      p       |      p       |      x       |      -       |      p       |      p       |       5        |
+| Humayra     |    0    |      n       |      n       |      n       |      n       |      p       |      p       |      p       |      3/3       |
+| Osman       |    0    |      p       |      p       |      -       |      x       |      -       |      -       |      -       |       2        |
+| Shahin      |    3    |      p       |      p       |      p       |      x       |      p       |      -       |      -       |       4        |
+| Tuhin       |    3    |      p       |      p       |      p       |      x       |      p       |      -       |      -       |       4        |
+| Mujahid     |    2    |      p       |      -       |      p       |      x       |      p       |      p       |      -       |       4        |
+| Nusrat      |    4    |      p       |      p       |      p       |      p       |      p       |      p       |      p       |       7        |
+| Yasmin      |    3    |      p       |      p       |      -       |      x       |      p       |      p       |      -       |       4        |
+| Omor        |    1    |      -       |      -       |      -       |      x       |      p       |      -       |      -       |       1        |
+| An_Nafi     |    0    |      p       |      p       |      -       |      x       |      p       |      p       |      p       |       5        |
+| Liza        |    7    |      p       |      p       |      p       |      p       |      p       |      -       |      -       |       5        |
+| Drishty     |    7    |      p       |      p       |      -       |      x       |      -       |      -       |      -       |       2        |
+| Nishan      |    5    |      2p      |      2p      |      2p      |      x       |      2p      |      2p      |      2p      |       6        |
+| Shonamoni   |    4    |      2p      |      2p      |      2p      |      x       |      2p      |      2p      |      2p      |       6        |
+| Alif        |    2    |      p       |      p       |      p       |      x       |      p       |      p       |      p       |       6        |
+| Mahmudullah | Nurcery |      p       |      p       |      -       |      p       |      p       |      p       |      p       |       6        |
 
 ### Week 2
 
-| Name        |  Class  | 8<br>`(Tue)` | 9<br>`(Wed)` | 10<br>`(Thu)` | 11<br>`(Fri)` | 12<br>`(Sat)` | 13<br>`(Sun)` | 14<br>`(Mon)` | Total<br>`(n)` |
+| Name        |  Class  | 8<br>`(Tue)` | 9<br>`(Wed)` | 10<br>`(Thu)` | 11<br>`(Fri)` | 12<br>`(Sat)` | 13<br>`(Sun)` | 14<br>`(Mon)` | Total<br>`(5)` |
 | :---------- | :-----: | :----------: | :----------: | :-----------: | :-----------: | :-----------: | :-----------: | :-----------: | :------------: |
-| Habiba      |    0    |      p       |      p       |       x       |       x       |       p       |       p       |               |                |
-| Humayra     |    o    |      p       |      p       |       x       |       x       |       p       |       p       |               |                |
-| Osman       |    0    |      -       |      -       |       x       |       x       |       -       |       -       |               |                |
-| Shahin      |    3    |      -       |      -       |       x       |       x       |       -       |       -       |               |                |
-| Tuhin       |    3    |      -       |      -       |       x       |       x       |       -       |       -       |               |                |
-| Mujahid     |    2    |      -       |      -       |       x       |       x       |      2p       |       -       |               |                |
-| Nusrat      |    4    |      -       |      -       |       p       |       x       |       -       |       p       |               |                |
-| Yasmin      |    3    |      p       |      p       |       x       |       x       |       -       |       p       |               |                |
-| Omor        |    1    |      -       |      -       |       x       |       x       |       -       |       -       |               |                |
-| An_Nafi     |    0    |      p       |      p       |       x       |       x       |       p       |       p       |               |                |
-| Liza        |    7    |      -       |      -       |       x       |       x       |       -       |       -       |               |                |
-| Shihab      |    7    |      -       |      -       |       x       |       x       |       -       |       -       |               |                |
-| Drishty     |    7    |      -       |      -       |       x       |       x       |       -       |       -       |               |                |
-| Nishan      |    5    |      p       |      -       |       x       |       x       |       -       |       -       |               |                |
-| Shonamoni   |    4    |      p       |      -       |       x       |       x       |       -       |       -       |               |                |
-| Alif        |    2    |      -       |      p       |       x       |       x       |       p       |               |               |                |
-| Mahmudullah | Nurcery |      p       |      2p      |       x       |       x       |       p       |      2p       |               |                |
+| Habiba      |    0    |      p       |      p       |       x       |       x       |       p       |       p       |       p       |       5        |
+| Humayra     |    o    |      p       |      p       |       x       |       x       |       p       |       p       |       p       |       5        |
+| Mujahid     |    2    |      -       |      -       |       x       |       x       |      2p       |       -       |       -       |       1        |
+| Nusrat      |    4    |      -       |      -       |       p       |       x       |       -       |       p       |      2p       |       3        |
+| Yasmin      |    3    |      p       |      p       |       x       |       x       |       -       |       p       |       -       |       3        |
+| An_Nafi     |    0    |      p       |      p       |       x       |       x       |       p       |       p       |       p       |       5        |
+| Nishan      |    5    |      p       |      -       |       x       |       x       |       -       |       -       |       -       |       1        |
+| Shonamoni   |    4    |      p       |      -       |       x       |       x       |       -       |       -       |       -       |       1        |
+| Alif        |    2    |      -       |      p       |       x       |       x       |       p       |       -       |       -       |       2        |
+| Mahmudullah | Nurcery |      p       |      2p      |       x       |       x       |       p       |      2p       |      2p       |       5        |
 
 ### Week 3
 
@@ -62,19 +54,7 @@
 | :---------- | :-----: | :-----------: | :-----------: | :-----------: | :-----------: | :-----------: | :-----------: | :-----------: | :------------: |
 | Habiba      |    0    |               |               |               |       x       |               |               |               |                |
 | Humayra     |    0    |               |               |               |       x       |               |               |               |                |
-| Osman       |    0    |               |               |               |       x       |               |               |               |                |
-| Shahin      |    3    |               |               |               |       x       |               |               |               |                |
-| Tuhin       |    3    |               |               |               |       x       |               |               |               |                |
-| Mujahid     |    2    |               |               |               |       x       |               |               |               |                |
-| Nusrat      |    4    |               |               |               |       x       |               |               |               |                |
-| Yasmin      |    3    |               |               |               |       x       |               |               |               |                |
-| Omor        |    1    |               |               |               |       x       |               |               |               |                |
 | An_Nafi     |    0    |               |               |               |       x       |               |               |               |                |
-| Liza        |    7    |               |               |               |       x       |               |               |               |                |
-| Shihab      |    7    |               |               |               |       x       |               |               |               |                |
-| Drishty     |    7    |               |               |               |       x       |               |               |               |                |
-| Nishan      |    5    |               |               |               |       x       |               |               |               |                |
-| Shonamoni   |    4    |               |               |               |       x       |               |               |               |                |
 | Alif        |    2    |               |               |               |       x       |               |               |               |                |
 | Mahmudullah | Nurcery |               |               |               |       x       |               |               |               |                |
 
@@ -84,19 +64,7 @@
 | :---------- | :-----: | :-----------: | :-----------: | :-----------: | :-----------: | :-----------: | :-----------: | :-----------: | :------------: |
 | Habiba      |    0    |               |               |               |       x       |               |               |               |                |
 | Humayra     |    0    |               |               |               |       x       |               |               |               |                |
-| Osman       |    0    |               |               |               |       x       |               |               |               |                |
-| Shahin      |    3    |               |               |               |       x       |               |               |               |                |
-| Tuhin       |    3    |               |               |               |       x       |               |               |               |                |
-| Mujahid     |    2    |               |               |               |       x       |               |               |               |                |
-| Nusrat      |    4    |               |               |               |       x       |               |               |               |                |
-| Yasmin      |    3    |               |               |               |       x       |               |               |               |                |
-| Omor        |    1    |               |               |               |       x       |               |               |               |                |
 | An_Nafi     |    0    |               |               |               |       x       |               |               |               |                |
-| Liza        |    7    |               |               |               |       x       |               |               |               |                |
-| Shihab      |    7    |               |               |               |       x       |               |               |               |                |
-| Drishty     |    7    |               |               |               |       x       |               |               |               |                |
-| Nishan      |    5    |               |               |               |       x       |               |               |               |                |
-| Shonamoni   |    4    |               |               |               |       x       |               |               |               |                |
 | Alif        |    2    |               |               |               |       x       |               |               |               |                |
 | Mahmudullah | Nurcery |               |               |               |       x       |               |               |               |                |
 
@@ -106,19 +74,7 @@
 | :---------- | :-----: | :-----------: | :-----------: | :-----------: | :------------: |
 | Habiba      |    0    |               |               |               |                |
 | Humayra     |    0    |               |               |               |                |
-| Osman       |    0    |               |               |               |                |
-| Shahin      |    3    |               |               |               |                |
-| Tuhin       |    3    |               |               |               |                |
-| Mujahid     |    2    |               |               |               |                |
-| Nusrat      |    4    |               |               |               |                |
-| Yasmin      |    3    |               |               |               |                |
-| Omor        |    1    |               |               |               |                |
 | An_Nafi     |    0    |               |               |               |                |
-| Liza        |    7    |               |               |               |                |
-| Shihab      |    7    |               |               |               |                |
-| Drishty     |    7    |               |               |               |                |
-| Nishan      |    5    |               |               |               |                |
-| Shonamoni   |    4    |               |               |               |                |
 | Alif        |    2    |               |               |               |                |
 | Mahmudullah | Nurcery |               |               |               |                |
 
@@ -128,18 +84,16 @@
 | :---------- | :-----------------------: |
 | Habiba      |                           |
 | Humayra     |                           |
-| Osman       |                           |
-| Shahin      |                           |
-| Tuhin       |                           |
-| Mujahid     |                           |
-| Nusrat      |                           |
-| Yasmin      |                           |
-| Omor        |                           |
+| Shahin      |             4             |
+| Tuhin       |             4             |
+| Mujahid     |             5             |
+| Nusrat      |            10             |
+| Yasmin      |             7             |
+| Omor        |             1             |
 | An_Nafi     |                           |
-| Liza        |                           |
-| Shihab      |                           |
-| Drishty     |                           |
-| Nishan      |                           |
-| Shonamoni   |                           |
+| Liza        |             5             |
+| Drishty     |             2             |
+| Nishan      |             7             |
+| Shonamoni   |             7             |
 | Alif        |                           |
 | Mahmudullah |                           |
