@@ -50,23 +50,23 @@
 
 ### Week 3
 
-| Name        |  Class  | 15<br>`(Tue)` | 16<br>`(Wed)` | 17<br>`(Thu)` | 18<br>`(Fri)` | 19<br>`(Sat)` | 20<br>`(Sun)` | 21<br>`(Mon)` | Total<br>`(n)` |
+| Name        |  Class  | 15<br>`(Tue)` | 16<br>`(Wed)` | 17<br>`(Thu)` | 18<br>`(Fri)` | 19<br>`(Sat)` | 20<br>`(Sun)` | 21<br>`(Mon)` | Total<br>`(6)` |
 | :---------- | :-----: | :-----------: | :-----------: | :-----------: | :-----------: | :-----------: | :-----------: | :-----------: | :------------: |
-| Habiba      |    0    |               |               |               |       x       |               |               |               |                |
-| Humayra     |    0    |               |               |               |       x       |               |               |               |                |
-| An_Nafi     |    0    |               |               |               |       x       |               |               |               |                |
-| Alif        |    2    |               |               |               |       x       |               |               |               |                |
-| Mahmudullah | Nurcery |               |               |               |       x       |               |               |               |                |
+| Habiba      |    0    |       p       |       p       |       -       |       x       |       -       |       -       |       -       |       2        |
+| Humayra     |    0    |       p       |       p       |       p       |       x       |       p       |       p       |       p       |       6        |
+| An_Nafi     |    0    |       p       |       p       |       p       |       x       |       p       |       p       |       p       |       6        |
+| Alif        |    2    |       p       |       p       |       p       |       x       |       p       |       -       |       -       |       4        |
+| Mahmudullah | Nurcery |      2p       |      2p       |      2p       |       x       |       p       |       p       |      2p       |       6        |
 
 ### Week 4
 
 | Name        |  Class  | 22<br>`(Tue)` | 23<br>`(Wed)` | 24<br>`(Thu)` | 25<br>`(Fri)` | 26<br>`(Sat)` | 27<br>`(Sun)` | 28<br>`(Mon)` | Total<br>`(n)` |
 | :---------- | :-----: | :-----------: | :-----------: | :-----------: | :-----------: | :-----------: | :-----------: | :-----------: | :------------: |
-| Habiba      |    0    |               |               |               |       x       |               |               |               |                |
-| Humayra     |    0    |               |               |               |       x       |               |               |               |                |
-| An_Nafi     |    0    |               |               |               |       x       |               |               |               |                |
-| Alif        |    2    |               |               |               |       x       |               |               |               |                |
-| Mahmudullah | Nurcery |               |               |               |       x       |               |               |               |                |
+| Habiba      |    0    |       -       |       -       |       -       |       x       |               |               |               |                |
+| Humayra     |    0    |       p       |       -       |       -       |       x       |               |               |               |                |
+| An_Nafi     |    0    |       -       |       p       |       p       |       x       |               |               |               |                |
+| Alif        |    2    |       -       |       -       |       -       |       x       |               |               |               |                |
+| Mahmudullah | Nurcery |      2p       |      2p       |       p       |       x       |               |               |               |                |
 
 ### Extra Days
 
