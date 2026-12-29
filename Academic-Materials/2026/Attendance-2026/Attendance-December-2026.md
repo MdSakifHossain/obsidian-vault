@@ -62,20 +62,20 @@
 
 | Name        |  Class  | 22<br>`(Tue)` | 23<br>`(Wed)` | 24<br>`(Thu)` | 25<br>`(Fri)` | 26<br>`(Sat)` | 27<br>`(Sun)` | 28<br>`(Mon)` | Total<br>`(n)` |
 | :---------- | :-----: | :-----------: | :-----------: | :-----------: | :-----------: | :-----------: | :-----------: | :-----------: | :------------: |
-| Habiba      |    0    |       -       |       -       |       -       |       x       |               |               |               |                |
-| Humayra     |    0    |       p       |       -       |       -       |       x       |               |               |               |                |
-| An_Nafi     |    0    |       -       |       p       |       p       |       x       |               |               |               |                |
-| Alif        |    2    |       -       |       -       |       -       |       x       |               |               |               |                |
-| Mahmudullah | Nurcery |      2p       |      2p       |       p       |       x       |               |               |               |                |
+| Habiba      |    0    |       -       |       -       |       -       |       x       |       p       |       -       |       p       |                |
+| Humayra     |    0    |       p       |       -       |       -       |       x       |       -       |       -       |       -       |                |
+| An_Nafi     |    0    |       -       |       p       |       p       |       x       |       -       |       -       |       -       |                |
+| Alif        |    2    |       -       |       -       |       -       |       x       |       -       |       -       |       -       |                |
+| Mahmudullah | Nurcery |      2p       |      2p       |       p       |       x       |      2p       |      2p       |      2p       |                |
 
 ### Extra Days
 
 | Name        |  Class  | 29<br>`(Tue)` | 30<br>`(Wed)` | 31<br>`(Thu)` | Total<br>`(n)` |
 | :---------- | :-----: | :-----------: | :-----------: | :-----------: | :------------: |
 | Habiba      |    0    |       p       |               |               |                |
-| Humayra     |    0    |               |               |               |                |
-| An_Nafi     |    0    |               |               |               |                |
-| Alif        |    2    |               |               |               |                |
+| Humayra     |    0    |       -       |               |               |                |
+| An_Nafi     |    0    |       -       |               |               |                |
+| Alif        |    2    |       -       |               |               |                |
 | Mahmudullah | Nurcery |               |               |               |                |
 
 ### Summary
