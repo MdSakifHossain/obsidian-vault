@@ -1,7 +1,5 @@
 # Custom Volume Shortcuts in Lyne Dots
 
-⬅️ [Arch Linux](./Arch-Linux.md)
-
 ## Arch Linux · Hyprland · WirePlumber
 
 On a desktop PC, there might not be dedicated multimedia keys for controlling system volume. Instead, we can assign ordinary keyboard shortcuts to increase, decrease, and mute the system volume.
@@ -60,13 +58,38 @@ Save the file and reload the Hyprland configuration if the changes aren't applie
 
 Now, holding `Alt + J` or `Alt + K` continuously adjusts the volume. `Alt + M` toggles mute.
 
-### 3. Why modify `settings.lua`?
+### 3. Enable the volume OSD
+
+The shortcuts now work, but there's another small detail: the volume indicator doesn't automatically appear on the screen.
+
+Lyne has a built-in OSD (On-Screen Display) that can show volume and brightness changes.
+
+To enable it:
+
+1. Open Lyne Settings using `Super + I`.
+2. Navigate to **Shell → OSD**.
+3. Find the **Behavior** section.
+4. Look for the `Show on` setting.
+5. Change it from `Shortcuts` to `Any change`.
+
+There are two available options:
+
+- **Shortcuts:** Show the OSD for recognized volume or brightness shortcuts.
+- **Any change:** Show the OSD whenever volume or brightness changes, including changes made by applications and headset buttons.
+
+Since our custom shortcuts use `wpctl`, selecting `Any change` allows Lyne to detect and display their volume changes too.
+
+Now try `Alt + J`, `Alt + K`, and `Alt + M`.
+
+The volume OSD should appear whenever the audio level or mute state changes.
+
+### 4. Why modify `settings.lua`?
 
 The Lyne Settings GUI lets us create ordinary shortcuts, but it doesn't expose every available Hyprland binding option.
 
 The `repeating` flag tells Hyprland to execute the command repeatedly while the shortcut is held.
 
-### 4. Where to keep custom configurations?
+### 5. Where to keep custom configurations?
 
 Lyne separates its repository-managed configuration from local customizations.
 
