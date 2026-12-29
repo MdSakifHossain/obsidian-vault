@@ -75,8 +75,8 @@
 | Habiba      |    0    |       p       |               |               |                |
 | Humayra     |    0    |       -       |               |               |                |
 | An_Nafi     |    0    |       -       |               |               |                |
-| Alif        |    2    |       -       |               |               |                |
-| Mahmudullah | Nurcery |               |               |               |                |
+| Alif        |    2    |       p       |               |               |                |
+| Mahmudullah | Nurcery |      2p       |               |               |                |
 
 ### Summary
 
