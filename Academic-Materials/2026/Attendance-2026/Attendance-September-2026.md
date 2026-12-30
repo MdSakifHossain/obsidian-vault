@@ -105,10 +105,6 @@
 | Name        | Total Attendance<br>`(25)` |
 | :---------- | :------------------------: |
 | Habiba      |             23             |
-| Jerin       |             9              |
-| An_Nafi     |             22             |
-| Shahin      |             5              |
-| Tuhin       |             13             |
 | Omor        |             20             |
 | Nusrat      |             20             |
 | Yasmin      |             21             |
@@ -117,4 +113,8 @@
 | Drishty     |             6              |
 | Nishan      |             23             |
 | Alif        |             17             |
+| Shahin      |             5              |
+| Tuhin       |             13             |
 | Mahmudullah |             25             |
+| Jerin       |             9              |
+| An_Nafi     |             22             |

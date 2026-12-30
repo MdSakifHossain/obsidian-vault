@@ -83,17 +83,17 @@
 | Name        | Total Attendance<br>`(n)` |
 | :---------- | :-----------------------: |
 | Habiba      |                           |
-| Humayra     |                           |
-| Shahin      |             4             |
-| Tuhin       |             4             |
-| Mujahid     |             5             |
+| Omor        |             1             |
 | Nusrat      |            10             |
 | Yasmin      |             7             |
-| Omor        |             1             |
-| An_Nafi     |                           |
 | Liza        |             5             |
 | Drishty     |             2             |
 | Nishan      |             7             |
 | Shonamoni   |             7             |
 | Alif        |                           |
+| Shahin      |             4             |
+| Tuhin       |             4             |
 | Mahmudullah |                           |
+| An_Nafi     |                           |
+| Mujahid     |             5             |
+| Humayra     |                           |

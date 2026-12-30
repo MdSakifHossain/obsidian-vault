@@ -97,8 +97,6 @@
 
 | Name        | Total Attendance<br>`(26)` |
 | ----------- | :------------------------: |
-| Shahin      |             12             |
-| Tuhin       |             12             |
 | Omor        |             25             |
 | Nusrat      |             22             |
 | Yasmin      |             24             |
@@ -108,4 +106,6 @@
 | Nishan      |             26             |
 | Shonamoni   |             26             |
 | Alif        |             15             |
+| Shahin      |             12             |
+| Tuhin       |             12             |
 | Mahmudullah |             21             |

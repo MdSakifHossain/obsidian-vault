@@ -119,19 +119,19 @@
 
 | Name        | Total Attendance<br>`(26)` |
 | :---------- | :------------------------: |
-| Habiba      |                            |
-| Osman       |                            |
-| Shahin      |                            |
-| Tuhin       |                            |
-| Mujahid     |                            |
-| Nusrat      |                            |
-| Yasmin      |                            |
-| Omor        |                            |
-| An_Nafi     |                            |
-| Liza        |                            |
-| Shihab      |                            |
-| Drishty     |                            |
-| Nishan      |                            |
-| Shonamoni   |                            |
-| Alif        |                            |
-| Mahmudullah |                            |
+| Habiba      |             23             |
+| Omor        |             21             |
+| Nusrat      |             25             |
+| Yasmin      |             27             |
+| Liza        |             26             |
+| Shihab      |             14             |
+| Drishty     |             6              |
+| Nishan      |             26             |
+| Shonamoni   |             26             |
+| Alif        |             23             |
+| Shahin      |             23             |
+| Tuhin       |             24             |
+| Mahmudullah |             26             |
+| An_Nafi     |             18             |
+| Mujahid     |             19             |
+| Osman       |             19             |

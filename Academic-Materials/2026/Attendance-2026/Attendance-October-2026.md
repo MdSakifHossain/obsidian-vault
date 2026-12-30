@@ -115,17 +115,17 @@
 | Name        | Total Attendance<br>`(25)` |
 | :---------- | :------------------------: |
 | Habiba      |             24             |
-| Shahin      |             20             |
-| Tuhin       |             20             |
-| Mujahid     |   6 # Started form 19th    |
+| Omor        |             14             |
 | Nusrat      |             17             |
 | Yasmin      |             18             |
-| Omor        |             14             |
-| An_Nafi     |             22             |
 | Liza        |             20             |
 | Shihab      |             7              |
 | Drishty     |             1              |
 | Nishan      |             24             |
 | Shonamoni   |             24             |
 | Alif        |             21             |
+| Shahin      |             20             |
+| Tuhin       |             20             |
 | Mahmudullah |             20             |
+| An_Nafi     |             22             |
+| Mujahid     |   6 # Started form 19th    |
