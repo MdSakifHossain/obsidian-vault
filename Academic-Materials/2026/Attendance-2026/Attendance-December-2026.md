@@ -60,13 +60,13 @@
 
 ### Week 4
 
-| Name        |  Class  | 22<br>`(Tue)` | 23<br>`(Wed)` | 24<br>`(Thu)` | 25<br>`(Fri)` | 26<br>`(Sat)` | 27<br>`(Sun)` | 28<br>`(Mon)` | Total<br>`(n)` |
+| Name        |  Class  | 22<br>`(Tue)` | 23<br>`(Wed)` | 24<br>`(Thu)` | 25<br>`(Fri)` | 26<br>`(Sat)` | 27<br>`(Sun)` | 28<br>`(Mon)` | Total<br>`(6)` |
 | :---------- | :-----: | :-----------: | :-----------: | :-----------: | :-----------: | :-----------: | :-----------: | :-----------: | :------------: |
-| Habiba      |    0    |       -       |       -       |       -       |       x       |       p       |       -       |       p       |                |
-| Humayra     |    0    |       p       |       -       |       -       |       x       |       -       |       -       |       -       |                |
-| An_Nafi     |    0    |       -       |       p       |       p       |       x       |       -       |       -       |       -       |                |
-| Alif        |    2    |       -       |       -       |       -       |       x       |       -       |       -       |       -       |                |
-| Mahmudullah | Nurcery |      2p       |      2p       |       p       |       x       |      2p       |      2p       |      2p       |                |
+| Habiba      |    0    |       -       |       -       |       -       |       x       |       p       |       -       |       p       |       2        |
+| Humayra     |    0    |       p       |       -       |       -       |       x       |       -       |       -       |       -       |       1        |
+| An_Nafi     |    0    |       -       |       p       |       p       |       x       |       -       |       -       |       -       |       2        |
+| Alif        |    2    |       -       |       -       |       -       |       x       |       -       |       -       |       -       |       0        |
+| Mahmudullah | Nurcery |      2p       |      2p       |       p       |       x       |      2p       |      2p       |      2p       |       6        |
 
 ### Extra Days
 
