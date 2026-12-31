@@ -70,19 +70,19 @@
 
 ### Extra Days
 
-| Name        |  Class  | 29<br>`(Tue)` | 30<br>`(Wed)` | 31<br>`(Thu)` | Total<br>`(n)` |
+| Name        |  Class  | 29<br>`(Tue)` | 30<br>`(Wed)` | 31<br>`(Thu)` | Total<br>`(3)` |
 | :---------- | :-----: | :-----------: | :-----------: | :-----------: | :------------: |
-| Habiba      |    0    |       p       |               |               |                |
-| Humayra     |    0    |       -       |       -       |               |                |
-| An_Nafi     |    0    |       -       |       -       |               |                |
-| Alif        |    2    |       p       |               |               |                |
-| Mahmudullah | Nurcery |      2p       |               |               |                |
+| Habiba      |    0    |       p       |       -       |       p       |       2        |
+| Humayra     |    0    |       -       |       -       |       -       |       0        |
+| An_Nafi     |    0    |       -       |       -       |       -       |       0        |
+| Alif        |    2    |       p       |       p       |               |                |
+| Mahmudullah | Nurcery |      2p       |      2p       |               |                |
 
 ### Summary
 
 | Name        | Total Attendance<br>`(6+5+6+6+)` | Total Attendance<br>`(n)` |
 | :---------- | :------------------------------: | :-----------------------: |
-| Habiba      |             5+5+2+2+             |                           |
+| Habiba      |            5+5+2+2+2             |            16             |
 | Omor        |            1+0+0+0+0             |             1             |
 | Nusrat      |            7+5+0+0+0             |            12             |
 | Yasmin      |            4+5+0+0+0             |             9             |
@@ -94,7 +94,7 @@
 | Shahin      |            4+0+0+0+0             |             4             |
 | Tuhin       |            4+0+0+0+0             |             4             |
 | Mahmudullah |             6+5+6+6+             |                           |
-| An_Nafi     |             5+5+6+2+             |                           |
+| An_Nafi     |            5+5+6+2+0             |            18             |
 | Mujahid     |            4+1+0+0+0             |             5             |
 | Osman       |            2+0+0+0+0             |             2             |
-| Humayra     |             3+5+6+1+             |                           |
+| Humayra     |            3+5+6+1+0             |            15             |
