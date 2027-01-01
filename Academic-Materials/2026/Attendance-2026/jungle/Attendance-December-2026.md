@@ -75,26 +75,26 @@
 | Habiba      |    0    |       p       |       -       |       p       |       2        |
 | Humayra     |    0    |       -       |       -       |       -       |       0        |
 | An_Nafi     |    0    |       -       |       -       |       -       |       0        |
-| Alif        |    2    |       p       |       p       |               |                |
-| Mahmudullah | Nurcery |      2p       |      2p       |               |                |
+| Alif        |    2    |       p       |       p       |       -       |       2        |
+| Mahmudullah | Nurcery |      2p       |      2p       |       p       |       3        |
 
 ### Summary
 
-| Name        | Total Attendance<br>`(6+5+6+6+)` | Total Attendance<br>`(n)` |
-| :---------- | :------------------------------: | :-----------------------: |
-| Habiba      |            5+5+2+2+2             |            16             |
-| Omor        |            1+0+0+0+0             |             1             |
-| Nusrat      |            7+5+0+0+0             |            12             |
-| Yasmin      |            4+5+0+0+0             |             9             |
-| Liza        |            5+0+0+0+0             |             5             |
-| Drishty     |            2+0+0+0+0             |             2             |
-| Nishan      |            6+1+0+0+0             |             7             |
-| Shonamoni   |            6+1+0+0+0             |             7             |
-| Alif        |             6+2+0+0+             |                           |
-| Shahin      |            4+0+0+0+0             |             4             |
-| Tuhin       |            4+0+0+0+0             |             4             |
-| Mahmudullah |             6+5+6+6+             |                           |
-| An_Nafi     |            5+5+6+2+0             |            18             |
-| Mujahid     |            4+1+0+0+0             |             5             |
-| Osman       |            2+0+0+0+0             |             2             |
-| Humayra     |            3+5+6+1+0             |            15             |
+| Name        | Total Attendance<br>`(26)` |
+| :---------- | :------------------------: |
+| Habiba      |             16             |
+| Omor        |             1              |
+| Nusrat      |             12             |
+| Yasmin      |             9              |
+| Liza        |             5              |
+| Drishty     |             2              |
+| Nishan      |             7              |
+| Shonamoni   |             7              |
+| Alif        |             10             |
+| Shahin      |             4              |
+| Tuhin       |             4              |
+| Mahmudullah |             26             |
+| An_Nafi     |             18             |
+| Mujahid     |             5              |
+| Osman       |             2              |
+| Humayra     |             15             |
